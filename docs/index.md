@@ -12,3 +12,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://shevchenkooooo2006-star.github.io/devops-docs/`.
+## Проверка битой ссылки
+[Несуществующая страница](missing-page.md)
